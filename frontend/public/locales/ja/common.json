@@ -1,0 +1,44 @@
+{
+  "nav": {
+    "home": "ホーム",
+    "projects": "プロジェクト",
+    "community": "コミュニティ",
+    "trends": "トレンド",
+    "mypage": "マイページ",
+    "login": "ログイン",
+    "signup": "サインアップ",
+    "logout": "ログアウト"
+  },
+  "auth": {
+    "email": "メール",
+    "password": "パスワード",
+    "nickname": "ニックネーム",
+    "login": "ログイン",
+    "signup": "サインアップ",
+    "githubLogin": "GitHubでログイン"
+  },
+  "project": {
+    "title": "タイトル",
+    "summary": "概要",
+    "description": "説明",
+    "status": "ステータス",
+    "create": "プロジェクト作成",
+    "apply": "応募",
+    "like": "いいね",
+    "applications": "応募者",
+    "invite": "招待"
+  },
+  "chat": {
+    "send": "送信",
+    "message": "メッセージ",
+    "placeholder": "メッセージを入力..."
+  },
+  "mypage": {
+    "profile": "プロフィール",
+    "myProjects": "マイプロジェクト",
+    "applications": "応募",
+    "invitations": "招待",
+    "averageScore": "平均スコア"
+  }
+}
+

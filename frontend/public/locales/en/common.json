@@ -1,0 +1,44 @@
+{
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "community": "Community",
+    "trends": "Trends",
+    "mypage": "My Page",
+    "login": "Login",
+    "signup": "Sign Up",
+    "logout": "Logout"
+  },
+  "auth": {
+    "email": "Email",
+    "password": "Password",
+    "nickname": "Nickname",
+    "login": "Login",
+    "signup": "Sign Up",
+    "githubLogin": "Login with GitHub"
+  },
+  "project": {
+    "title": "Title",
+    "summary": "Summary",
+    "description": "Description",
+    "status": "Status",
+    "create": "Create Project",
+    "apply": "Apply",
+    "like": "Like",
+    "applications": "Applications",
+    "invite": "Invite"
+  },
+  "chat": {
+    "send": "Send",
+    "message": "Message",
+    "placeholder": "Enter message..."
+  },
+  "mypage": {
+    "profile": "Profile",
+    "myProjects": "My Projects",
+    "applications": "My Applications",
+    "invitations": "My Invitations",
+    "averageScore": "Average Score"
+  }
+}
+
